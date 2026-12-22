@@ -61,7 +61,3 @@ The Instruction ROM (`instruction_fetch.vhd`) and Data RAM (`ram.vhd`) are prelo
   - `led(2)`: `MemWrite`
   - `led(1)`: `MemToReg`
   - `led(0)`: `RegWrite`
-
-## Additional Files
-
-- `schematic.pdf` — Synthesized RTL schematic
